@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('city')">City</button>
+        <button onclick="filterImages('animals')">Animals</button>
+        <button onclick="filterImages('food')">Food</button>
+        <button onclick="filterImages('technology')">Technology</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+
+        <!-- Nature -->
+        <img src="https://picsum.photos/id/1015/400/300" class="nature" onclick="openImage(0)">
+        <img src="https://picsum.photos/id/1018/400/300" class="nature" onclick="openImage(1)">
+        <img src="https://picsum.photos/id/1020/400/300" class="nature" onclick="openImage(2)">
+        <img src="https://picsum.photos/id/1024/400/300" class="nature" onclick="openImage(3)">
+        <img src="https://picsum.photos/id/1036/400/300" class="nature" onclick="openImage(4)">
+        <img src="https://picsum.photos/id/1043/400/300" class="nature" onclick="openImage(5)">
+        <img src="https://loremflickr.com/400/300/nature?lock=13" class="nature" onclick="openImage(6)">
+        <img src="https://loremflickr.com/400/300/valley?lock=24" class="nature" onclick="openImage(7)">
+        <img src="https://loremflickr.com/400/300/hills?lock=25" class="nature" onclick="openImage(8)">
+        <img src="https://loremflickr.com/400/300/lake?lock=16" class="nature" onclick="openImage(9)">
+        <img src="https://loremflickr.com/400/300/river?lock=17" class="nature" onclick="openImage(10)">
+        <img src="https://loremflickr.com/400/300/waterfall?lock=18" class="nature" onclick="openImage(11)">
+        <img src="https://loremflickr.com/400/300/beach?lock=19" class="nature" onclick="openImage(12)">
+        <img src="https://loremflickr.com/400/300/sunset?lock=20" class="nature" onclick="openImage(13)">
+        <img src="https://loremflickr.com/400/300/sunrise?lock=21" class="nature" onclick="openImage(14)">
+        <img src="https://loremflickr.com/400/300/flowers?lock=22" class="nature" onclick="openImage(15)">
+        <img src="https://loremflickr.com/400/300/trees?lock=23" class="nature" onclick="openImage(16)">
+        <img src="https://loremflickr.com/400/300/valley?lock=24" class="nature" onclick="openImage(17)">
+        <img src="https://loremflickr.com/400/300/hills?lock=25" class="nature" onclick="openImage(18)">
+        <img src="https://loremflickr.com/400/300/jungle?lock=26" class="nature" onclick="openImage(19)">
+        <img src="https://loremflickr.com/400/300/ocean?lock=27" class="nature" onclick="openImage(20)">
+        <img src="https://loremflickr.com/400/300/island?lock=28" class="nature" onclick="openImage(21)">
+        <img src="https://loremflickr.com/400/300/canyon?lock=29" class="nature" onclick="openImage(22)">
+        <img src="https://loremflickr.com/400/300/meadow?lock=30" class="nature" onclick="openImage(23)">
+        <img src="https://loremflickr.com/400/300/rainforest?lock=31" class="nature" onclick="openImage(24)">
+        <img src="https://loremflickr.com/400/300/snow?lock=32" class="nature" onclick="openImage(25)">
+
+        <!-- City -->
+        <img src="https://picsum.photos/id/1011/400/300" class="city" onclick="openImage(26)">
+        <img src="https://picsum.photos/id/1012/400/300" class="city" onclick="openImage(27)">
+        <img src="https://picsum.photos/id/1049/400/300" class="city" onclick="openImage(28)">
+        <img src="https://picsum.photos/id/1050/400/300" class="city" onclick="openImage(29)">
+        <img src="https://loremflickr.com/400/300/city?lock=13" class="city" onclick="openImage(30)">
+        <img src="https://loremflickr.com/400/300/skyscraper?lock=14" class="city" onclick="openImage(31)">
+        <img src="https://loremflickr.com/400/300/downtown?lock=15" class="city" onclick="openImage(32)">
+        <img src="https://loremflickr.com/400/300/street?lock=16" class="city" onclick="openImage(33)">
+        <img src="https://loremflickr.com/400/300/buildings?lock=17" class="city" onclick="openImage(34)">
+        <img src="https://loremflickr.com/400/300/cityscape?lock=18" class="city" onclick="openImage(35)">
+        <img src="https://loremflickr.com/400/300/bridge?lock=19" class="city" onclick="openImage(36)">
+        <img src="https://loremflickr.com/400/300/night-city?lock=20" class="city" onclick="openImage(37)">
+        <img src="https://loremflickr.com/400/300/urban?lock=21" class="city" onclick="openImage(38)">
+        <img src="https://loremflickr.com/400/300/metropolis?lock=22" class="city" onclick="openImage(39)">
+        <img src="https://loremflickr.com/400/300/highway?lock=23" class="city" onclick="openImage(40)">
+        <img src="https://loremflickr.com/400/300/town?lock=24" class="city" onclick="openImage(41)">
+        <img src="https://loremflickr.com/400/300/architecture?lock=25" class="city" onclick="openImage(42)">
+        <img src="https://loremflickr.com/400/300/skyline?lock=26" class="city" onclick="openImage(43)">
+        <img src="https://loremflickr.com/400/300/traffic?lock=27" class="city" onclick="openImage(44)">
+        <img src="https://loremflickr.com/400/300/park?lock=28" class="city" onclick="openImage(45)">
+        <img src="https://loremflickr.com/400/300/plaza?lock=29" class="city" onclick="openImage(46)">
+        <img src="https://loremflickr.com/400/300/avenue?lock=30" class="city" onclick="openImage(47)">
+        <img src="https://loremflickr.com/400/300/city-lights?lock=31" class="city" onclick="openImage(48)">
+        <img src="https://loremflickr.com/400/300/business-district?lock=32" class="city" onclick="openImage(49)">
+
+        <!-- Animals -->
+        <img src="https://picsum.photos/id/237/400/300" class="animals" onclick="openImage(50)">
+        <img src="https://picsum.photos/id/433/400/300" class="animals" onclick="openImage(51)">
+        <img src="https://picsum.photos/id/593/400/300" class="animals" onclick="openImage(52)">
+        <img src="https://picsum.photos/id/659/400/300" class="animals" onclick="openImage(53)">
+        <img src="https://picsum.photos/id/718/400/300" class="animals" onclick="openImage(54)">
+        <img src="https://picsum.photos/id/783/400/300" class="animals" onclick="openImage(55)">
+        <img src="https://picsum.photos/id/1025/400/300" class="animals" onclick="openImage(56)">
+        <img src="https://picsum.photos/id/1024/400/300" class="animals" onclick="openImage(57)">
+        <img src="https://picsum.photos/id/1062/400/300" class="animals" onclick="openImage(58)">
+        <img src="https://picsum.photos/id/1074/400/300" class="animals" onclick="openImage(59)">
+        <img src="https://picsum.photos/id/1084/400/300" class="animals" onclick="openImage(60)">
+        <img src="https://picsum.photos/id/169/400/300" class="animals" onclick="openImage(61)">
+        <img src="https://picsum.photos/id/219/400/300" class="animals" onclick="openImage(62)">
+        <img src="https://picsum.photos/id/237/400/300" class="animals" onclick="openImage(63)">
+        <img src="https://picsum.photos/id/1024/400/300" class="animals" onclick="openImage(64)">
+        <img src="https://picsum.photos/id/338/400/300" class="animals" onclick="openImage(65)">
+        <img src="https://picsum.photos/id/577/400/300" class="animals" onclick="openImage(66)">
+
+        <!-- Food -->
+        <img src="https://loremflickr.com/400/300/burger?lock=2" class="food" onclick="openImage(67)">
+        <img src="https://loremflickr.com/400/300/pasta?lock=3" class="food" onclick="openImage(68)">
+        <img src="https://loremflickr.com/400/300/biryani?lock=4" class="food" onclick="openImage(69)">
+        <img src="https://loremflickr.com/400/300/dosa?lock=5" class="food" onclick="openImage(70)">
+        <img src="https://loremflickr.com/400/300/idli?lock=6" class="food" onclick="openImage(71)">
+        <img src="https://loremflickr.com/400/300/noodles?lock=7" class="food" onclick="openImage(72)">
+        <img src="https://loremflickr.com/400/300/hotdog?lock=25" class="food" onclick="openImage(73)">
+        <img src="https://loremflickr.com/400/300/dumplings?lock=26" class="food" onclick="openImage(74)">
+        <img src="https://loremflickr.com/400/300/bbq?lock=27" class="food" onclick="openImage(75)">
+        <img src="https://loremflickr.com/400/300/seafood?lock=28" class="food" onclick="openImage(76)">
+        <img src="https://loremflickr.com/400/300/steak?lock=12" class="food" onclick="openImage(77)">
+        <img src="https://loremflickr.com/400/300/fried-chicken?lock=13" class="food" onclick="openImage(78)">
+        <img src="https://loremflickr.com/400/300/sushi?lock=14" class="food" onclick="openImage(79)">
+        <img src="https://loremflickr.com/400/300/tacos?lock=15" class="food" onclick="openImage(80)">
+        <img src="https://loremflickr.com/400/300/pancakes?lock=16" class="food" onclick="openImage(81)">
+        <img src="https://loremflickr.com/400/300/cupcake?lock=29" class="food" onclick="openImage(82)">
+        <img src="https://loremflickr.com/400/300/curry?lock=18" class="food" onclick="openImage(83)">
+        <img src="https://loremflickr.com/400/300/ramen?lock=19" class="food" onclick="openImage(84)">
+        <img src="https://loremflickr.com/400/300/chocolate?lock=20" class="food" onclick="openImage(85)">
+        <img src="https://loremflickr.com/400/300/cookies?lock=21" class="food" onclick="openImage(86)">
+        <img src="https://loremflickr.com/400/300/pie?lock=22" class="food" onclick="openImage(87)">
+        <img src="https://loremflickr.com/400/300/waffles?lock=23" class="food" onclick="openImage(88)">
+        <img src="https://loremflickr.com/400/300/breakfast?lock=24" class="food" onclick="openImage(89)">
+
+        <!-- Technology -->
+        <img src="https://picsum.photos/id/180/400/300" class="technology" onclick="openImage(90)">
+        <img src="https://picsum.photos/id/201/400/300" class="technology" onclick="openImage(91)">
+        <img src="https://picsum.photos/id/250/400/300" class="technology" onclick="openImage(92)">
+        <img src="https://picsum.photos/id/365/400/300" class="technology" onclick="openImage(93)">
+        <img src="https://loremflickr.com/400/300/computer?lock=1" class="technology" onclick="openImage(94)">
+        <img src="https://loremflickr.com/400/300/laptop?lock=2" class="technology" onclick="openImage(95)">
+        <img src="https://loremflickr.com/400/300/server?lock=8" class="technology" onclick="openImage(96)">
+        <img src="https://loremflickr.com/400/300/robot?lock=11" class="technology" onclick="openImage(97)">
+        <img src="https://loremflickr.com/400/300/drone?lock=12" class="technology" onclick="openImage(98)">
+        <img src="https://loremflickr.com/400/300/programming?lock=14" class="technology" onclick="openImage(99)">
+        <img src="https://loremflickr.com/400/300/electronics?lock=16" class="technology" onclick="openImage(100)">
+        <img src="https://loremflickr.com/400/300/headphones?lock=21" class="technology" onclick="openImage(101)">
+        <img src="https://loremflickr.com/400/300/smartwatch?lock=22" class="technology" onclick="openImage(102)">
+        <img src="https://loremflickr.com/400/300/camera?lock=23" class="technology" onclick="openImage(103)">
+        <img src="https://loremflickr.com/400/300/gaming?lock=24" class="technology" onclick="openImage(104)">
+        <img src="https://loremflickr.com/400/300/gaming-pc?lock=25" class="technology" onclick="openImage(105)">
+        <img src="https://loremflickr.com/400/300/playstation?lock=26" class="technology" onclick="openImage(106)">
+        <img src="https://loremflickr.com/400/300/xbox?lock=27" class="technology" onclick="openImage(107)">
+        <img src="https://loremflickr.com/400/300/macbook?lock=28" class="technology" onclick="openImage(108)">
+        <img src="https://loremflickr.com/400/300/iphone?lock=29" class="technology" onclick="openImage(109)">
+        <img src="https://loremflickr.com/400/300/android?lock=30" class="technology" onclick="openImage(110)">
+        <img src="https://loremflickr.com/400/300/network?lock=31" class="technology" onclick="openImage(111)">
+        <img src="https://loremflickr.com/400/300/router?lock=32" class="technology" onclick="openImage(112)">
+        <img src="https://loremflickr.com/400/300/satellite?lock=33" class="technology" onclick="openImage(113)">
+        <img src="https://loremflickr.com/400/300/microchip?lock=34" class="technology" onclick="openImage(114)">
+        <img src="https://loremflickr.com/400/300/3d-printer?lock=35" class="technology" onclick="openImage(115)">
+        <img src="https://loremflickr.com/400/300/automation?lock=36" class="technology" onclick="openImage(116)">
+        <img src="https://loremflickr.com/400/300/innovation?lock=37" class="technology" onclick="openImage(117)">
+        <img src="https://loremflickr.com/400/300/workstation?lock=38" class="technology" onclick="openImage(118)">
+        <img src="https://loremflickr.com/400/300/developer?lock=39" class="technology" onclick="openImage(119)">
+        <img src="https://loremflickr.com/400/300/office-tech?lock=40" class="technology" onclick="openImage(120)">
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <span class="close" onclick="closeImage()">×</span>
+
+        <button class="prev" onclick="previousImage()">❮</button>
+
+        <img id="lightboxImage">
+
+        <button class="next" onclick="nextImage()">❯</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
